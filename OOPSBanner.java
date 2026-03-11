@@ -26,29 +26,42 @@ public class OOPSBanner {
 
         // Pattern for O
         charPatternMap.put('O', new String[]{
-                " *** ",
-                "*   *",
-                "*   *",
-                "*   *",
-                " *** "
+                "   ***    ",
+                " **   **  ",
+                "**     ** ",
+                "**     ** ",
+                "**     ** ",
+                "**     ** ",
+                "**     ** ",
+                " **   **  ",
+                "   ***    "
         });
 
         // Pattern for P
         charPatternMap.put('P', new String[]{
-                "**** ",
-                "*   *",
-                "**** ",
-                "*    ",
-                "*    "
+                "******   ",
+                "**   **  ",
+                "**    ** ",
+                "**   **  ",
+                "******   ",
+                "**       ",
+                "**       ",
+                "**       ",
+                "**       "
+
         });
 
         // Pattern for S
         charPatternMap.put('S', new String[]{
-                " ****",
-                "*    ",
-                " *** ",
-                "    *",
-                "**** "
+                "  *****  ",
+                " **      ",
+                "**       ",
+                " **      ",
+                "   ***   ",
+                "      ** ",
+                "       **",
+                "      ** ",
+                " *****   "
         });
 
         String bannerWord = "OOPS";
